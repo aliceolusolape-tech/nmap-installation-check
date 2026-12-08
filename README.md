@@ -46,3 +46,7 @@ This practical helped me understand how to verify the availability of Nmap and u
 ## Author
 
 Alice Olusolape Ilori
+
+## Evidence
+
+![Nmap Installation Check](evidence/nmap-installation-check.png)
